@@ -1,0 +1,119 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit&display=swap");
+
+:root {
+  --Blue-500: hsl(215, 51%, 70%);
+  --Cyan-400: hsl(178, 100%, 50%);
+  --Blue-950: hsl(217, 54%, 11%);
+  --Blue-900: hsl(216, 50%, 16%);
+  --Blue-800: hsl(215, 32%, 27%);
+  --White: hsl(0, 0%, 100%);
+  --Weight-300: 300;
+  --Weight-400: 400;
+  --Weight-600: 600;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  justify-content: center;
+  background-color: var(--Blue-950);
+  font-family: "Outfit", sans-serif;
+}
+
+main {
+  background-color: var(--Blue-900);
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 24rem;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.65), 0 0 60px rgba(30, 120, 255, 0.15);
+}
+
+.equilibrium-img {
+  border-radius: 0.625rem;
+}
+
+h1 {
+  color: var(--White);
+  font-weight: var(--Weight-600);
+  font-size: 1.5rem;
+  line-height: 120%;
+  letter-spacing: 0;
+}
+
+.text {
+  color: var(--Blue-500);
+  font-weight: var(--Weight-300);
+  font-size: 1.25rem;
+  line-height: 140%;
+  letter-spacing: 0;
+}
+
+.status {
+  display: flex;
+  justify-content: space-between;
+}
+
+.cryptocurrency {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--Cyan-400);
+  font-weight: var(--Weight-600);
+  font-size: 1rem;
+}
+
+.time-left {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--Blue-500);
+  font-weight: var(--Weight-300);
+  font-size: 1rem;
+}
+
+hr {
+  border: none;
+  height: 0.005rem;
+  background-color: var(--Blue-800);
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+  color: var(--Blue-500);
+  font-weight: var(--Weight-300);
+  font-size: 1.1rem;
+  line-height: 140%;
+  letter-spacing: 0;
+  padding-bottom: 0.5rem;
+}
+
+.user-pic {
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid var(--White);
+  border-radius: 50%;
+}
+
+span {
+  color: var(--White);
+}
+
+@media (max-width: 390px) {
+  main {
+    width: 20rem;
+  }
+}
